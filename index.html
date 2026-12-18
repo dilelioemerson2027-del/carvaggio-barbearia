@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caravaggio Barbearia — Agende seu horário</title>
+<meta name="claude:search" content="Página de agendamento de uma barbearia em Londrina. O cliente escolhe o serviço, o dia e o horário, coloca o nome e envia o pedido pronto pelo WhatsApp. Visual preto, branco e vinho, estilo site de barbearia com reserva online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0b;--card:#161616;--line:#2a2a2a;--ink:#f4f1e8;--mute:#a49f92;--gold:#c8283f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1{font-family:Cinzel,Georgia,serif}h2{font-family:Oswald,Impact,sans-serif;line-height:1.05;margin:0}
+a{color:var(--gold)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:radial-gradient(circle at 50% 0,#2a0a10 0,#0b0b0b 65%);padding:34px 0 26px;text-align:center;border-bottom:1px solid var(--line)}
+.hero img{width:150px;height:150px;border-radius:50%;box-shadow:0 0 0 3px var(--gold),0 10px 40px #c8283f44}
+.hero h1{font-size:clamp(34px,7vw,52px);margin-top:16px;letter-spacing:.5px}
+.hero h1 span{color:var(--gold)}
+.hero p{color:var(--mute);margin:8px 0 0}
+.info{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:16px;font-size:14px;color:var(--mute)}
+.info b{color:var(--ink);font-weight:600}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/7QCEUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAGgcAigAYkZCTUQwYTAwMGFiMzAxMDAwMGNhMDIwMDAwMGIwNDAwMDAzNDA0MDAwMDQ2MDQwMDAwODYwNjAwMDAyZTA5MDAwMDg3MDkwMDAwYWEwOTAwMDBiNzA5MDAwMDVkMGMwMDAwAP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEFBQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgAlgCWAwEiAAIRAQMRAf/EAH4AAQEAAgMBAAAAAAAAAAAAAAAHBAYBAgUDEAABAwIEAAgKCQUAAAAAAAABAgMRAAQFEiExEyIwMkFRgbEjQEJSYGFxkaHwEBQVIDNDksHRJGKi0vERAAICAQQBAgUFAQAAAAAAAAERACExQVFhcYGRoRAgMLHxQGDB0fDh/9oADAMBAAIAAwAAAAGMAAAAAAAAAWeMWcjAAAAD18o159fkAAALPGLORgAyjFZvYwNh8KkHsafl6p1+9GltB13t8dYZX0cYL0MA4As8Ys5GAPv8BkdsUdqpKfsUrRaV4HX7Y+Pzp3PX79sVz88vF4ACzxizkZVDXDUuKHwT7i060TxZdcJ9zvvcnvF80A0NvniGvKr9SSc0n7Evs8wp5rvjapyUvJlfJX/MmXJSe0z5LppOg8FT7ykVb5y0U7rMxRc+VdjMrEYs5GAOeB63z80eg88Zvfzx6Xbyxk5PmgABZ4xZyMAAAAAAAAAWeMWcjAAAAAAAAAFnjFnIws4jCziMLOIws4jCziMLOIws4jCziMLOIxZw/9oACAEBAAEFAvQFuzecH2bcUpJSeXZw595OIOvsD65dCsWs3Lh5xtTZ5LgzlU0U1wOpEG7eW3bYoMoCFEZrq7XianFPcGcpZIrgDm+/nMKcKqDqgZmlWi7u2xhkiuBVTFs88cZcC7jOY4VVcKqeTCyKubNV439iP1iZQh3xCanksMQhq3cxRx1NisWzOOs5Hrp5xDONJQDYuJYof0l7ilsfreJeGuQUXNYPaIdUvGXJavS0qyvBeqwhvg38Lt0qqxxE3Dt40GncMdQppzDHGxc3KrRF8s3Vo/drtm7+xDq7zEltO44nMQUujChmdw3FHFPW602t1Y4apl7DEhx+ytvqasIWVO4Q8Emxw5Vs5cO8Kup+iampqampqan6J+7P3lugoQ4kJZd4OkOALdWFKfczqW4lSUvQgKgNOJSPTf8A/9oACAEDAAE/AfGG0pV5K1K/t27qIjQ6cihSRuFT6lR+1OrzqKtp9Af/2gAIAQIAAT8B8YPZyRoCPQH/2gAIAQEABj8C9AZS2tQ6wDX4K/01BEEdB8QzIbJT16DvphCFZPBDMNBqK/FP6hQLac3g0ZtumaKVCFDccnm6NqExxqIkcXfq6qjqq0yqKZCtjG1W5kypqTJJ17a3+NZm9CgJBCVRtMbmlF1ISuBIHsrN1UPX8/vWXSf55COitTtRM6nf6Lbg4OQKnUDc1bpMSlqPdXOHvNeCOgy5uNl66XBmIHuFZeihrzdqzTrymhIq3U2pGjcGVRrXOb/XWVrQBICsuxV0+OO3Ckhak6JmlJWEkKHQkCPZRdIHHdSnXzU6qoKTzXEg+6rYtpBUtOvECp0HqpuEhLmXwgTtNWrRA8KFKVMeVzO6iDzc/wDivbvrKPzMuXt076SynZJCO3pNXbIA4miOwf7Clrc1Q0JjrNcVLaUebkG1LWlKZXtIBy6zpXA3CEqzbKAgg9lPtmFZQfgd6euHBm4PYHr3oNvJSpC9IyjSloGwOlO26zl4TmnqNKUrLA2hQVm9gFMtJCTCJMpCuMTrvTbh56Dr0aHT+KtSJgCFjs2NNOM8x7fqSf8AlFKAnKiAmUAmAOumnh5SYV6iPn4Vb3J/KQrN7QNPjS3j5AUr2qO1JCgmFTOVIFPIVo27seiDqKleRTMHjSkg9Whq4BSkiFRITEzpFF58hOUHKmQSVH2U855yT71bU6y5oHNO2uGeKQhqTuNT0UpfnGfGAnp0+FFMc7p7qPz0is3RNSPVU/PeaAjm/J+NZY6/jFKHXFEETm07P+93px//2gAIAQEBAT8h/YL1zgkD5n5FD46sQIjsH9A8RYyOmDhjJhAQUDr0heOO8sbrgyELJSWRt7QhI1EyPp7Xb1BcLXeXkAwLxg366ON30e4ZLcw5iokQexDnfNjMFjaKdKM0JPIrxG5URAWwQ1yCsyaw0JtbAotTpzAYqLIO8gY7P+Rl3V1kUSAUdqAwFtYAReaLnXbuEL59TyaQ1WudICAYMMcD1QGYIO5IF29eQ4SJmybJg7eFdRC+0AHAKV00BsQf4D7QnCGqOA5BOsJSgOG4Afea9m0hn76Qkv6CkvXAztAI8jJQvwlkPu4S7P06voCRFXQ7gie+s/xP6j0hnBALbPI/QghrH3Pr9IkEECCBjQ6s5ixlAyPkA+IcAVoDqCPBUABIFVB0K9j5gXwM8dDtmP8AOyAwKhTb7jglLEWe6xXuiBzMgQQwbMtk9INguaaVp0BhaZmgLJMWTueINbwpAeDOf7INixHgjT4CPtGt4p0cD/xRzpYIBwCFwOJVRSpGDQ4QKsLsAg4rcGCwAtnAqWI1VLuNmeC4M4VOZ3eG2/5BKchMJp8MCFpEeQESgCHk6gVAepmJeIhDjBgjw4q5QDZiDRgFoTSjdNQcWIKXqTwMuwZp3awhIg+ptg9y0HsUYO6GWByf7GYS/rOGUG5yfEA05lcEskBp5h+w0PUJjVRDc5B/IYPiOAYdACqIQraOevA5hFD+4R1AF81PYwlSptoLEKgEAQapIu3dzkZ9R+DbxmPuYS3jYZUbeNvG3MBDWNvCXGw6gKxCXmP4Ezkk/MvBTxCEHU5ew5cK4yWdKWmtC3YzGCTYAFrU0RwJQxsOjRfQ+0Wg4C9SAATk/cwCjWx0vH4OoM5gojVsZ12FmCNrZ9ErFLUdQaS6OEXCqcg1XCjdDph++P/aAAwDAQECAAMBAAAQ888888888o888848888o884wdY408o8ssoOQc88oMYUAwcAAsgEQIok4ogQI8s8Mc8c88o888888888o888888888owwwwwwwwwg/9oACAEDAQE/EP1AxJHoP3DDmgkMg0R9Ed5QX8koK1rK/YP/2gAIAQIAAT8Q9JBP/9oACAEBAQE/EP2CE6cBLZEYQzTu4aDtkCP0AM3FgFrQz1E731yx8hAbciBkFwR1AdiS3uBRPxYOCLH0+RTDLNj0GYDmgDYDDAGweQZBEv4jm1YnRDHtAKpFsRH3i7Ot+HhrZxTnuQ6IIOZyRvcujWlpmtBHEMBX11gSz4w2PA5NoJG3E70bXSOaKEw2BGg1YpVhmjMIRByCj4+fvVYI2JEaNGacwEGjCgGgbFCZGAywG4AjF2hgYkEiySckzyhIuB/Cbl1RbMNYhXVDzTtR0hGlwC454PbuO7u+VbWxrLSlga2UHFkLKgGIGHuzA3kIZNNUIRIySyTkk/TEIhyBj8Ge0CK4GhfMG3TAPPYYCPoi+RfJgCHRn5Z9BfA+6tEfyExYgL1QIOyGvEOWNkiJubcH4/gKKV8JY0JETF/NAWbC5fg1PGggNEke6QPgE88pOyYoALIC5tN7/wCmAv4rEA1E4b2qHexlAKniAZQm0wwQZKxQaXQUZlSny1NmD+Wslx44Y8ISpXCALB6x8u7gPQPsc/yvtgf4NMKUDqHxeAXDSLkBYmoGOc3/AMWY42NzPSX0EzeD324dKCvSUCJrDmB+iTN3SZy3o/daLufHpGhLmoHDQ41JzwQg+Ed+IiV/4RImG8Xk8fwrAAU7LvZRWAcZwdWLfbDYy6OZ944m8qKSyscDAKEJVRcUe3wOZmMWYTZJPmfljCMkfMAwnAZUJCCzGLhNkrzc/MGYAh5gA0Qebhci1KLODqFJkjxULYie7gMBMqEk2blWg3JPzBdwrQ4doxMzFqWDgt4QgVn3hgbZWEGdbqbCjAIoUDQ9DwilAewPJgrU+5h8dzQVcinZomwTMOR+ABvaGIeBHO2uombeB64YDWlat6wxoFIhWdX9jiz++P/Z" alt="Logo da Caravaggio Barbearia">
+    <h1>Caravaggio <span>Barbearia</span></h1>
+    <p>Marque seu horário em menos de um minuto, a qualquer hora do dia.</p>
+    <div class="info">
+      <span><b>Endereço:</b> R. Mato Grosso, 775 · Centro · Londrina</span>
+      <span><b>WhatsApp:</b> (43) 99996-8139</span>
+    </div>
+  </div>
+</header>
+
+<style>
+main{padding:28px 0 40px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+.step h2{font-size:24px;margin-bottom:14px}
+.step h2 small{font-family:Inter,sans-serif;font-size:14px;color:var(--mute);font-weight:400;margin-left:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.opt{all:unset;box-sizing:border-box;cursor:pointer;background:#0f0f0f;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:44px;text-align:left}
+.opt strong{display:block;font-weight:600}
+.opt span{font-size:13px;color:var(--mute)}
+.opt[aria-pressed=true]{border-color:var(--gold);background:#24080d}
+.opt[aria-pressed=true] span{color:var(--gold)}
+.opt:disabled{opacity:.35;cursor:not-allowed}
+.days{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.days .opt{flex:0 0 86px;text-align:center;scroll-snap-align:start}
+.times{grid-template-columns:repeat(auto-fill,minmax(82px,1fr))}
+.times .opt{text-align:center;padding:10px 6px}
+.empty{color:var(--mute);margin:0}
+label{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}
+input{width:100%;font:16px Inter,sans-serif;color:var(--ink);background:#0f0f0f;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:44px}
+input:focus{border-color:var(--gold);outline:none}
+</style>
+<main class="wrap">
+  <section class="step">
+    <h2>1. Serviço</h2>
+    <div class="grid" id="servicos"></div>
+  </section>
+  <section class="step">
+    <h2>2. Dia</h2>
+    <div class="days" id="dias"></div>
+  </section>
+  <section class="step">
+    <h2>3. Horário <small id="horaInfo"></small></h2>
+    <div class="grid times" id="horas"></div>
+  </section>
+  <section class="step">
+    <h2>4. Seu nome</h2>
+    <label for="nome">Como podemos te chamar?</label>
+    <input id="nome" autocomplete="name" placeholder="Ex.: João">
+  </section>
+</main>
+
+<style>
+.bar{position:sticky;bottom:0;background:#0b0b0bee;backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 0}
+.bar .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.resumo{font-size:14px;color:var(--mute)}
+.resumo b{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--gold);color:#fff;font-weight:700;text-decoration:none;font-family:Oswald,sans-serif;font-size:18px;letter-spacing:.3px}
+.btn[aria-disabled=true]{background:#3a3a3a;color:#8a8a8a;pointer-events:none}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:22px 0 30px}
+</style>
+<div class="bar">
+  <div class="wrap">
+    <div class="resumo" id="resumo">Escolha serviço, dia e horário.</div>
+    <a class="btn" id="enviar" href="#" target="_blank" rel="noopener" aria-disabled="true">Agendar pelo WhatsApp</a>
+  </div>
+</div>
+<footer>Seg a Sex 10h–20h · Sáb 9h20–17h20 · Dom fechado</footer>
+
+<script>
+{
+const ZAP='5543999968139';
+const servicos=[
+  {n:'Corte',d:'30 min'},
+  {n:'Degradê / fade',d:'40 min'},
+  {n:'Corte na tesoura',d:'40 min'},
+  {n:'Barba / barboterapia',d:'30 min'},
+  {n:'Corte + barba',d:'1 h'},
+  {n:'Corte infantil',d:'30 min'},
+  {n:'Relaxamento',d:'40 min'}
+];
+// dia da semana: [abre, fecha] em minutos; null = fechado
+const horario={0:null,1:[600,1200],2:[600,1200],3:[600,1200],4:[600,1200],5:[600,1200],6:[560,1040]};
+const semana=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const meses=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const st={s:null,d:null,h:null};
+const $=id=>document.getElementById(id);
+
+const dias=[];
+const hoje=new Date();hoje.setHours(0,0,0,0);
+for(let i=0;i<14;i++){const d=new Date(hoje);d.setDate(hoje.getDate()+i);dias.push(d)}
+
+function pad(n){return String(n).padStart(2,'0')}
+function rotulo(d,i){return i===0?'Hoje':i===1?'Amanhã':semana[d.getDay()]}
+
+function drawServ(){
+  $('servicos').innerHTML=servicos.map((s,i)=>`<button class="opt" data-i="${i}" aria-pressed="${st.s===i}"><strong>${s.n}</strong><span>${s.d}</span></button>`).join('');
+}
+function drawDias(){
+  $('dias').innerHTML=dias.map((d,i)=>{const f=!horario[d.getDay()];return `<button class="opt" data-i="${i}" aria-pressed="${st.d===i}" ${f?'disabled':''}><strong>${rotulo(d,i)}</strong><span>${d.getDate()} ${meses[d.getMonth()]}</span></button>`}).join('');
+}
+function slots(i){
+  const d=dias[i],h=horario[d.getDay()];if(!h)return[];
+  const out=[],agora=new Date();
+  for(let m=h[0];m<h[1];m+=30){
+    const t=new Date(d);t.setHours(0,m,0,0);
+    if(t>agora)out.push(pad(Math.floor(m/60))+':'+pad(m%60));
+  }
+  return out;
+}
+function drawHoras(){
+  const el=$('horas');
+  if(st.d===null){el.innerHTML='<p class="empty">Escolha um dia primeiro.</p>';$('horaInfo').textContent='';return}
+  const l=slots(st.d);
+  $('horaInfo').textContent=l.length?l.length+' livres':'';
+  el.innerHTML=l.length?l.map(h=>`<button class="opt" data-h="${h}" aria-pressed="${st.h===h}">${h}</button>`).join(''):'<p class="empty">Sem horários neste dia.</p>';
+}
+function update(){
+  const nome=$('nome').value.trim();
+  const ok=st.s!==null&&st.d!==null&&st.h;
+  const btn=$('enviar');
+  if(ok){
+    const d=dias[st.d],dt=`${semana[d.getDay()]}, ${pad(d.getDate())}/${pad(d.getMonth()+1)}`;
+    $('resumo').innerHTML='';
+    const b=document.createElement('b');b.textContent=`${servicos[st.s].n} · ${dt} · ${st.h}`;
+    $('resumo').append(b);
+    const msg=`Olá, Caravaggio! Quero agendar:\n✂️ ${servicos[st.s].n}\n📅 ${dt}\n🕐 ${st.h}`+(nome?`\nNome: ${nome}`:'');
+    btn.href=`https://wa.me/${ZAP}?text=${encodeURIComponent(msg)}`;
+    btn.setAttribute('aria-disabled','false');
+  }else{
+    $('resumo').textContent='Escolha serviço, dia e horário.';
+    btn.href='#';btn.setAttribute('aria-disabled','true');
+  }
+}
+
+$('servicos').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;st.s=+b.dataset.i;drawServ();update()});
+$('dias').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b||b.disabled)return;st.d=+b.dataset.i;st.h=null;drawDias();drawHoras();update()});
+$('horas').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(!b)return;st.h=b.dataset.h;drawHoras();update()});
+$('nome').addEventListener('input',update);
+
+drawServ();drawDias();drawHoras();update();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
